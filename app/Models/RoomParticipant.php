@@ -17,4 +17,10 @@ class RoomParticipant extends Model
         'joined_at' => 'datetime',
         'left_at' => 'datetime',
     ];
+
+    public function guest()
+{
+    return $this->belongsTo(\App\Models\Guest::class, 'guest_id');
+}
+
 }
